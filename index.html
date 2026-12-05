@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Pokédex</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- 01. NOVO: Fundo animado -->
+
+    <div class="ambient" aria-hidden="true"></div>
+
+
+    <!-- 02. ATUALIZADO: Cabeçalho -->
+
+    <header>
+
+        <div class="system">
+
+            <span>PKDX / V.04</span>
+
+            <span>● SYSTEM ONLINE</span>
+
+        </div>
+
+        <h1>POKÉDEX</h1>
+
+        <p>POKÉMON DATABASE</p>
+
+
+        <!-- 03. NOVO: Controle das animações -->
+
+        <button id="replay" type="button">
+
+            Reiniciar animações
+
+        </button>
+
+        <p id="motion-status" aria-live="polite"></p>
+
+    </header>
+
+
+    <!-- 04. ATUALIZADO: Área dos Pokémon -->
+
+    <main>
+
+        <section id="pokedex" aria-label="Pokémon">
+
+            <!-- Cards gerados pelo JavaScript -->
+
+        </section>
+
+    </main>
+
+
+    <!-- 05. NOVO: Rodapé -->
+
+    <footer>
+
+        Clique em um card para reiniciar seus atributos.
+
+    </footer>
+
+</body>
+
+</html>
